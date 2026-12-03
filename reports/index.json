@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261203-202142-3wmp",
+      "title": "Miss Léading",
+      "commanders": [
+        "Miss Léading"
+      ],
+      "guild": {
+        "id": "187E83EC-8A2F-E611-80D4-E4115BE8E905",
+        "name": "Some Lazy Aussie Players",
+        "tag": "SLAP"
+      },
+      "dateStart": "2026-12-03T09:21:42.000Z",
+      "dateEnd": "2026-12-03T10:31:56.411Z",
+      "dateLabel": "12/3/2026, 8:21:42 PM - 12/3/2026, 9:31:56 PM",
+      "url": "https://newguygwlogs.github.io/Slap/?report=20261203-202142-3wmp",
+      "publishedBy": "newguygwlogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 29
+      }
+    },
+    {
       "id": "20261201-200659-zubr",
       "title": "Markus Is One",
       "commanders": [
